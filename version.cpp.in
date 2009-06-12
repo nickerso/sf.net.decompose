@@ -46,7 +46,7 @@
 /*DATE_STRING*/
 
 /* just a counter to keep track of stuff? */
-static char* VersionString = "0.1.0-devel";
+static const char* VersionString = "0.1.0-devel";
 
 std::string getVersion()
 {
